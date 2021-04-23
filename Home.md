@@ -1,12 +1,12 @@
 
-<h1 align="center"><img src="./assets/Music.gif" width="30px">Welcome to the Advanced-Discord-Music-Bot wiki!<img src="./assets/Music.gif" width="30px"></h1>
+## Welcome to the Advanced-Discord-Music-Bot wiki!
 
 ## 📝 Info
 Advanced Discord Music Bot ;)
 
 Support me and my bots by checking [My Bots Below](https://github.com/compteccharan/Advanced-Discord-Music-Bot/#-my-bots)
 
-<h2 align="left"><img src="./assets/316264057659326464.png" width="30px"> Installation </h2>
+## Installation
 Fork This repo and run it
 
 Added `Install.bat` and `Start.bat` So You can just run these to start project.
@@ -19,7 +19,7 @@ Change Your TOKEN and PREFIX in `.env`
 [Dj Bot](https://discord.com/oauth2/authorize?client_id=818410071653351474&scope=bot)
  
 
-<h2 align="left"><img src="./assets/821437673448800256.png" width="30px"> Support Friend </h2>
+## Support Friend
 
 [Discord](https://discord.gg/tsWa6CEupW)
 
